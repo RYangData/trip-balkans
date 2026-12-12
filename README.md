@@ -2,6 +2,8 @@
 
 A one-page planner for a week-long trip with friends across Corfu, southern Albania and Montenegro, written before anything was booked. Its focus is the hard part of that route: ferries, land borders, Schengen rules and car hire, plus a clear list of what is still to book.
 
+Live: https://balkans-boys.vercel.app
+
 ## Features
 
 - One Leaflet map with every stop, beach and food spot, geocoded from OpenStreetMap
