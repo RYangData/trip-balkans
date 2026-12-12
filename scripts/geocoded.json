@@ -1,0 +1,318 @@
+{
+  "cfu-airport": {
+    "lat": 39.6019011,
+    "lng": 19.9140363,
+    "display": "Διεθνής Αερολιμένας Κέρκυρας «Ιωάννης Καποδίστριας», Γεωργάκη Κώστα, Αεροδρόμιο, Γαρίτσα, Μαντούκι, Κέρκυρα, Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 491 00, Ελλάς",
+    "type": "aerodrome",
+    "cc": "gr"
+  },
+  "corfu-town": {
+    "lat": 39.622716,
+    "lng": 19.9249438,
+    "display": "Κέρκυρα, Μνημείο Ένωσης των Επτανήσων, Αννουντσιάτα, Πόρτα Ρεμούντα, Παλιά Πόλη Κέρκυρας, Κέρκυρα, Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 491 00, Ελλάς",
+    "type": "memorial",
+    "cc": "gr"
+  },
+  "corfu-port": {
+    "lat": 39.6272669,
+    "lng": 19.9168058,
+    "display": "Μαρίνα Νέου Φρουρίου, Σταθμός Εσωτερικού, Λιμάνι Κέρκυρας, Πλατυτέρα, Μαντούκι, Κέρκυρα, Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 491 00, Ελλάς",
+    "type": "marina",
+    "cc": "gr"
+  },
+  "old-fortress": {
+    "lat": 39.6234142,
+    "lng": 19.9295061,
+    "display": "Παλαιό Φρούριο, Κορυφή Ξηράς, Πόρτα Ρεμούντα, Παλιά Πόλη Κέρκυρας, Κέρκυρα, Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 491 00, Ελλάς",
+    "type": "attraction",
+    "cc": "gr"
+  },
+  "achilleion": {
+    "lat": 39.562782,
+    "lng": 19.9041515,
+    "display": "Αχίλλειο, Κέρκυρα - Αχίλλειο, Ποντή, Πέραμα, Γαστούρι, Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 490 84, Ελλάς",
+    "type": "museum",
+    "cc": "gr"
+  },
+  "paleokastritsa": {
+    "lat": 39.674417,
+    "lng": 19.7213592,
+    "display": "Hotel Corfu valley view, Κέρκυρας - Παλαιοκαστρίτσας, Παλαιοκαστρίτσα, Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 490 83, Ελλάς",
+    "type": "hotel",
+    "cc": "gr"
+  },
+  "porto-timoni": {
+    "lat": 39.7150927,
+    "lng": 19.657751,
+    "display": "Πόρτο Τιμόνι, Αφιώνας, Δήμος Βόρειας Κέρκυρας, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 490 81, Ελλάς",
+    "type": "beach",
+    "cc": "gr"
+  },
+  "canal-damour": {
+    "lat": 39.796366,
+    "lng": 19.6998398,
+    "display": "Canal D' Amour, Σκριπερό - Σιδάρι - Περουλάδες, Σιδάρι, Δήμος Βόρειας Κέρκυρας, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 490 81, Ελλάς",
+    "type": "swimming_area",
+    "cc": "gr"
+  },
+  "mount-pantokrator": {
+    "lat": 39.7480584,
+    "lng": 19.8720777,
+    "display": "Παντοκράτωρ, Δήμος Βόρειας Κέρκυρας, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, Ελλάς",
+    "type": "peak",
+    "cc": "gr"
+  },
+  "kassiopi": {
+    "lat": 39.7891062,
+    "lng": 19.9220526,
+    "display": "Κασσιόπη, Δημοτική Ενότητα Κασσωπαίων, Δήμος Βόρειας Κέρκυρας, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, Ελλάς",
+    "type": "village",
+    "cc": "gr"
+  },
+  "agni-bay": {
+    "lat": 39.7446979,
+    "lng": 19.9337659,
+    "display": "San Antonio Corfu Resort, Τζάβρου - Κασσιόπη - Σιδάρι, Κουλούρα, Καλάμι, Δημοτική Ενότητα Κασσωπαίων, Δήμος Βόρειας Κέρκυρας, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 491 00, Ελλάς",
+    "type": "retail",
+    "cc": "gr"
+  },
+  "saranda": {
+    "lat": 39.8752198,
+    "lng": 20.0065258,
+    "display": "Sarandë, Bashkia Sarandë, Qarku i Vlorës, 9701, Shqipëria",
+    "type": "administrative",
+    "cc": "al"
+  },
+  "saranda-port": {
+    "lat": 39.8712906,
+    "lng": 20.0030631,
+    "display": "Porti i Sarandës, Rruga Mitat Hoxha, Limjoni (Sarandë), Gjashtë, Sarandë, Bashkia Sarandë, Qarku i Vlorës, 9701, Shqipëria",
+    "type": "marina",
+    "cc": "al"
+  },
+  "butrint": {
+    "lat": 39.7572865,
+    "lng": 20.032287,
+    "display": "Parku Kombëtar i Butrintit, Ksamil, Bashkia Sarandë, Qarku i Vlorës, 9706, Shqipëria",
+    "type": "national_park",
+    "cc": "al"
+  },
+  "ksamil": {
+    "lat": 39.7701379,
+    "lng": 20.0037922,
+    "display": "Ksamil, Bashkia Sarandë, Qarku i Vlorës, 9706, Shqipëria",
+    "type": "administrative",
+    "cc": "al"
+  },
+  "blue-eye": {
+    "lat": 39.9237699,
+    "lng": 20.1924974,
+    "display": "Syri i Kaltër, Krongj, Mesopotam, Bashkia Finiq, Qarku i Vlorës, 9717, Shqipëria",
+    "type": "spring",
+    "cc": "al"
+  },
+  "gjipe": {
+    "lat": 40.1329844,
+    "lng": 19.6747723,
+    "display": "Gjipe, Ilias, Himarë, Bashkia Himarë, Qarku i Vlorës, 9425, Shqipëria",
+    "type": "stream",
+    "cc": "al"
+  },
+  "dhermi": {
+    "lat": 40.151199,
+    "lng": 19.6414118,
+    "display": "Dhërmi, Himarë, Bashkia Himarë, Qarku i Vlorës, 9425, Shqipëria",
+    "type": "village",
+    "cc": "al"
+  },
+  "himare": {
+    "lat": 40.102163,
+    "lng": 19.7472977,
+    "display": "Himarë, Bashkia Himarë, Qarku i Vlorës, 9425, Shqipëria",
+    "type": "administrative",
+    "cc": "al"
+  },
+  "llogara": {
+    "lat": 40.1981912,
+    "lng": 19.5924127,
+    "display": "Qafa e Llogarasë, Orikum, Bashkia Vlorë, Qarku i Vlorës, 9426, Shqipëria",
+    "type": "yes",
+    "cc": "al"
+  },
+  "porto-palermo": {
+    "lat": 40.062179,
+    "lng": 19.79071,
+    "display": "Kalaja e Porto Palermos, Rruga Vangjel Zoto, Himarë, Bashkia Himarë, Qarku i Vlorës, 9425, Shqipëria",
+    "type": "yes",
+    "cc": "al"
+  },
+  "gjirokaster": {
+    "lat": 40.0770871,
+    "lng": 20.1393359,
+    "display": "Gjirokastër, Bashkia Gjirokastër, Qarku i Gjirokastrës, 6001, Shqipëria",
+    "type": "administrative",
+    "cc": "al"
+  },
+  "gjirokaster-castle": {
+    "lat": 40.0732316,
+    "lng": 20.1400082,
+    "display": "Kalaja e Gjirokastrës, Rruga Peço Qirka, Hoxhagrad, Bashkia Gjirokastër, Qarku i Gjirokastrës, 6001, Shqipëria",
+    "type": "attraction",
+    "cc": "al"
+  },
+  "berat": {
+    "lat": 40.7018636,
+    "lng": 19.9580758,
+    "display": "Berat, Bashkia Berat, Qarku i Beratit, 5001, Shqipëria",
+    "type": "administrative",
+    "cc": "al"
+  },
+  "vlore": {
+    "lat": 40.4707602,
+    "lng": 19.4912716,
+    "display": "Vlorë, Bashkia Vlorë, Qarku i Vlorës, 9401-9403, Shqipëria",
+    "type": "administrative",
+    "cc": "al"
+  },
+  "kotor": {
+    "lat": 42.423829,
+    "lng": 18.7594691,
+    "display": "Stunning view to Kotor bay and Old town - C2 Vista, Put II Dalmatinske Brigade, Škaljari, Opština Kotor, 85331, Crna Gora / Црна Гора",
+    "type": "guest_house",
+    "cc": "me"
+  },
+  "kotor-fortress": null,
+  "perast": {
+    "lat": 42.4862681,
+    "lng": 18.6988592,
+    "display": "Perast, Opština Kotor, 85336, Crna Gora / Црна Гора",
+    "type": "town",
+    "cc": "me"
+  },
+  "our-lady-rocks": {
+    "lat": 42.4868666,
+    "lng": 18.6885904,
+    "display": "Gospa od Škrpjela, Perast, Crna Gora / Црна Гора",
+    "type": "islet",
+    "cc": "me"
+  },
+  "budva": {
+    "lat": 42.2779909,
+    "lng": 18.8377896,
+    "display": "Montenegro Backpackers Home Budva, 12, Vuka Karadžića, Tvrđava Stari grad, Stari Grad, Budva, Opština Budva, 85313, Crna Gora / Црна Гора",
+    "type": "guest_house",
+    "cc": "me"
+  },
+  "sveti-stefan": {
+    "lat": 42.2556515,
+    "lng": 18.89695,
+    "display": "Sveti Stefan, Opština Budva, 85315, Crna Gora / Црна Гора",
+    "type": "administrative",
+    "cc": "me"
+  },
+  "lovcen": {
+    "lat": 42.3713698,
+    "lng": 18.8557127,
+    "display": "Nacionalni park Lovćen, Dolovi, Prijestolnica Cetinje, Crna Gora / Црна Гора",
+    "type": "protected_area",
+    "cc": "me"
+  },
+  "njegusi": {
+    "lat": 42.4312967,
+    "lng": 18.8247712,
+    "display": "Njeguši, Prijestolnica Cetinje, 85339, Crna Gora / Црна Гора",
+    "type": "village",
+    "cc": "me"
+  },
+  "tivat": {
+    "lat": 42.4303762,
+    "lng": 18.6988104,
+    "display": "Tivat, Opština Tivat, Crna Gora / Црна Гора",
+    "type": "administrative",
+    "cc": "me"
+  },
+  "tivat-airport": {
+    "lat": 42.4037252,
+    "lng": 18.7248291,
+    "display": "Aerodrom Tivat, Aerodromska, Mrčevac, Opština Tivat, 85230, Crna Gora / Црна Гора",
+    "type": "aerodrome",
+    "cc": "me"
+  },
+  "podgorica-airport": {
+    "lat": 42.3592055,
+    "lng": 19.2499266,
+    "display": "Aerodrom Podgorica, Ulica Kuća Rakića 1, Rakića Kuće, Podgorica, Opština Zeta, 81304, Crna Gora / Црна Гора",
+    "type": "aerodrome",
+    "cc": "me"
+  },
+  "bay-of-kotor": {
+    "lat": 42.4542486,
+    "lng": 18.6720302,
+    "display": "Boka kotorska, Škaljari, Opština Kotor, Crna Gora / Црна Гора",
+    "type": "bay",
+    "cc": "me"
+  },
+  "cetinje": {
+    "lat": 42.389633,
+    "lng": 18.9246085,
+    "display": "Cetinje, Prijestolnica Cetinje, 81250, Crna Gora / Црна Гора",
+    "type": "city",
+    "cc": "me"
+  },
+  "mojkovac": {
+    "lat": 42.4517622,
+    "lng": 18.5367516,
+    "display": "Herceg Novi, Opština Herceg Novi, 85340, Crna Gora / Црна Гора",
+    "type": "administrative",
+    "cc": "me"
+  },
+  "border-qafebote": {
+    "lat": 39.6595303,
+    "lng": 20.1830111,
+    "display": "Konispol, Bashkia Konispol, Qarku i Vlorës, 9705, Shqipëria",
+    "type": "administrative",
+    "cc": "al"
+  },
+  "border-sukobin": {
+    "lat": 42.0163689,
+    "lng": 19.3705463,
+    "display": "Granični prelaz Sukobin, M-1, Sukobin - Sukobina, Opština Ulcinj - Komuna e Ulqinit, Crna Gora / Црна Гора",
+    "type": "police",
+    "cc": "me"
+  },
+  "f-rex": {
+    "lat": 39.6244404,
+    "lng": 19.9235582,
+    "display": "REX, 66, Καποδιστρίου, Αννουντσιάτα, Πόρτα Ρεμούντα, Παλιά Πόλη Κέρκυρας, Κέρκυρα, Δήμος Κεντρικής Κέρκυρας και Διαποντίων Νήσων, Περιφερειακή Ενότητα Κέρκυρας, Περιφέρεια Ιονίων Νήσων, Αποκεντρωμένη Διοίκηση Πελοποννήσου, Δυτικής Ελλάδας και Ιονίου, 491 00, Ελλάς",
+    "type": "restaurant",
+    "cc": "gr"
+  },
+  "f-limani-saranda": {
+    "lat": 39.873159,
+    "lng": 20.0074565,
+    "display": "Limani, Rruga Jonianët, Gjashtë, Sarandë, Bashkia Sarandë, Qarku i Vlorës, 9701, Shqipëria",
+    "type": "bar",
+    "cc": "al"
+  },
+  "f-mrizi": {
+    "lat": 41.8990867,
+    "lng": 19.6730624,
+    "display": "Mrizi i Zanave, Rruga Lezhë - Vau I Dejës, Lagjja e Sipërme, Fishtë, Bashkia Lezhë, Qarku i Lezhës, 4505, Shqipëria",
+    "type": "restaurant",
+    "cc": "al"
+  },
+  "f-catovica": {
+    "lat": 42.4860506,
+    "lng": 18.6498452,
+    "display": "Ćatovića Mlini, Ulica IX, Morinj, Opština Kotor, 85338, Crna Gora / Црна Гора",
+    "type": "restaurant",
+    "cc": "me"
+  },
+  "f-konoba-scala": {
+    "lat": 42.4236359,
+    "lng": 18.771524,
+    "display": "Scala Santa, Pjaca Škaljarska, Kotor, Opština Kotor, 85330, Crna Gora / Црна Гора",
+    "type": "restaurant",
+    "cc": "me"
+  }
+}

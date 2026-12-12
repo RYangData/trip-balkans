@@ -1,0 +1,9 @@
+.next
+node_modules
+# Local-only files: agent launcher, build brief, design notes, research scripts.
+# (scripts/photos.json stays: lib/photos.ts imports it at build time.)
+*.sh
+BRIEF.md
+DESIGN.md
+scripts/*.mjs
+scripts/geocoded.json

@@ -1,0 +1,443 @@
+{
+  "corfu-town": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Corfu_old_town_%26_Old_Fortress.jpg/960px-Corfu_old_town_%26_Old_Fortress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Cplakidas",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corfu_old_town_%26_Old_Fortress.jpg",
+    "via": "Corfu Old Town",
+    "title": "File:Corfu old town & Old Fortress.jpg"
+  },
+  "old-fortress": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Corfu_Old_Fortress_R01.jpg/960px-Corfu_Old_Fortress_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marc Ryckaert (MJJR)",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corfu_Old_Fortress_R01.jpg",
+    "via": "Old Fortress Corfu",
+    "title": "File:Corfu Old Fortress R01.jpg"
+  },
+  "achilleion": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Achilleion_Terrace_Corfu%281%29.jpg/960px-Achilleion_Terrace_Corfu%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Thomas Schoch",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Achilleion_Terrace_Corfu(1).jpg",
+    "via": "Achilleion Corfu",
+    "title": "File:Achilleion Terrace Corfu(1).jpg"
+  },
+  "mount-pantokrator": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Corfu-Mount_Pantokrator.jpg/960px-Corfu-Mount_Pantokrator.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Florival fr",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corfu-Mount_Pantokrator.jpg",
+    "via": "Pantokrator Corfu",
+    "title": "File:Corfu-Mount Pantokrator.jpg"
+  },
+  "kassiopi": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Corfu_Kassiopi_R01.jpg/960px-Corfu_Kassiopi_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marc Ryckaert (MJJR)",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corfu_Kassiopi_R01.jpg",
+    "via": "Kassiopi Corfu",
+    "title": "File:Corfu Kassiopi R01.jpg"
+  },
+  "paleokastritsa": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Corfu_Paleokastritsa_Beach_R01.jpg/960px-Corfu_Paleokastritsa_Beach_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marc Ryckaert (MJJR)",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corfu_Paleokastritsa_Beach_R01.jpg",
+    "via": "Paleokastritsa",
+    "title": "File:Corfu Paleokastritsa Beach R01.jpg"
+  },
+  "porto-timoni": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Porto_Timoni_beach_Corfu_%2847081300044%29.jpg/960px-Porto_Timoni_beach_Corfu_%2847081300044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "dronepicr",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porto_Timoni_beach_Corfu_(47081300044).jpg",
+    "via": "Porto Timoni Corfu",
+    "title": "File:Porto Timoni beach Corfu (47081300044).jpg"
+  },
+  "canal-damour": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Canal_d%27amour_in_Corfu.JPG/960px-Canal_d%27amour_in_Corfu.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "No machine-readable author provided. Tasoskessaris assumed (based on copyright c",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Canal_d%27amour_in_Corfu.JPG",
+    "via": "Canal d'Amour Sidari",
+    "title": "File:Canal d'amour in Corfu.JPG"
+  },
+  "agni-bay": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Corfu_-_Kalami_%282003%29.jpg/960px-Corfu_-_Kalami_%282003%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hedwig Storch",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corfu_-_Kalami_(2003).jpg",
+    "via": "Kalami Corfu",
+    "title": "File:Corfu - Kalami (2003).jpg"
+  },
+  "saranda": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Saranda_Albania_2.jpg/960px-Saranda_Albania_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Images by Gina",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saranda_Albania_2.jpg",
+    "via": "Saranda Albania",
+    "title": "File:Saranda Albania 2.jpg"
+  },
+  "butrint": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/9/94/Butrint%2C_Albania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Marc Morell",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Butrint,_Albania.jpg",
+    "via": "Butrint",
+    "title": "File:Butrint, Albania.jpg"
+  },
+  "blue-eye": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Blue_Eye_%28Syri_i_kalt%C3%ABr%29_01.JPG/960px-Blue_Eye_%28Syri_i_kalt%C3%ABr%29_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pudelek (Marcin Szala)",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_Eye_(Syri_i_kalt%C3%ABr)_01.JPG",
+    "via": "Syri i Kalter",
+    "title": "File:Blue Eye (Syri i kaltër) 01.JPG"
+  },
+  "llogara": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Llogara_pass_1.jpg/960px-Llogara_pass_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diego Galli",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Llogara_pass_1.jpg",
+    "via": "Llogara Pass",
+    "title": "File:Llogara pass 1.jpg"
+  },
+  "gjirokaster": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Gjirokast%D1%91r_%28by_Pudelek%29.JPG/960px-Gjirokast%D1%91r_%28by_Pudelek%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pudelek (Marcin Szala)",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_(by_Pudelek).JPG",
+    "via": "Gjirokaster",
+    "title": "File:Gjirokastёr (by Pudelek).JPG"
+  },
+  "gjirokaster-castle": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/View_of_Gjirokaster_Castle.jpg/960px-View_of_Gjirokaster_Castle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jocelyn777",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Gjirokaster_Castle.jpg",
+    "via": "curated",
+    "title": "File:View of Gjirokaster Castle.jpg"
+  },
+  "berat": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/The_old_city_of_Berat.jpg/960px-The_old_city_of_Berat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Ivan Koev",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_old_city_of_Berat.jpg",
+    "via": "Berat",
+    "title": "File:The old city of Berat.jpg"
+  },
+  "ksamil": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Ksamil.jpg/960px-Ksamil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons",
+    "licence": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Ksamil.jpg",
+    "via": "Ksamil",
+    "title": "File:Ksamil.jpg"
+  },
+  "gjipe": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Gjipe_Beach%2C_Albania.JPG/960px-Gjipe_Beach%2C_Albania.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pudelek (Marcin Szala)",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gjipe_Beach,_Albania.JPG",
+    "via": "Gjipe beach",
+    "title": "File:Gjipe Beach, Albania.JPG"
+  },
+  "dhermi": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Dh%C3%ABrmi_Kisha_Sh%C3%ABn_Harallambi.JPG/960px-Dh%C3%ABrmi_Kisha_Sh%C3%ABn_Harallambi.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Albinfo",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dh%C3%ABrmi_Kisha_Sh%C3%ABn_Harallambi.JPG",
+    "via": "Dhermi",
+    "title": "File:Dhërmi Kisha Shën Harallambi.JPG"
+  },
+  "himare": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Himara_Albania_boat.jpg/960px-Himara_Albania_boat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "wstuppert",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Himara_Albania_boat.jpg",
+    "via": "Himara",
+    "title": "File:Himara Albania boat.jpg"
+  },
+  "porto-palermo": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Porto_Palermo_Castle_%28by_Pudelek%29_1.JPG/960px-Porto_Palermo_Castle_%28by_Pudelek%29_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pudelek",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Porto_Palermo_Castle_(by_Pudelek)_1.JPG",
+    "via": "Porto Palermo",
+    "title": "File:Porto Palermo Castle (by Pudelek) 1.JPG"
+  },
+  "kotor": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Kotor_and_Boka_kotorska_-_view_from_city_wall.jpg/960px-Kotor_and_Boka_kotorska_-_view_from_city_wall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pudelek (Marcin Szala)",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kotor_and_Boka_kotorska_-_view_from_city_wall.jpg",
+    "via": "Kotor",
+    "title": "File:Kotor and Boka kotorska - view from city wall.jpg"
+  },
+  "kotor-fortress": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/San_Giovanni_Fortress%2C_Montenegro.jpg/960px-San_Giovanni_Fortress%2C_Montenegro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Desemeus",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:San_Giovanni_Fortress,_Montenegro.jpg",
+    "via": "San Giovanni fortress Kotor",
+    "title": "File:San Giovanni Fortress, Montenegro.jpg"
+  },
+  "perast": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Widok_na_Perast_od_strony_morza_05.JPG/960px-Widok_na_Perast_od_strony_morza_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Marcin Konsek",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Widok_na_Perast_od_strony_morza_05.JPG",
+    "via": "Perast",
+    "title": "File:Widok na Perast od strony morza 05.JPG"
+  },
+  "our-lady-rocks": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Kotor_area_Our_Lady_of_the_Rocks.JPG/960px-Kotor_area_Our_Lady_of_the_Rocks.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Brian Dell",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Kotor_area_Our_Lady_of_the_Rocks.JPG",
+    "via": "Our Lady of the Rocks",
+    "title": "File:Kotor area Our Lady of the Rocks.JPG"
+  },
+  "lovcen": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Lovcen-008-p1010045.jpg/960px-Lovcen-008-p1010045.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikimedia Commons",
+    "licence": "GPL",
+    "source": "https://commons.wikimedia.org/wiki/File:Lovcen-008-p1010045.jpg",
+    "via": "Lovcen",
+    "title": "File:Lovcen-008-p1010045.jpg"
+  },
+  "cetinje": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Mausoleum_of_Danilo_I%2C_Metropolitan_of_Cetinje_01.jpg/960px-Mausoleum_of_Danilo_I%2C_Metropolitan_of_Cetinje_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Milica Buha",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Danilo_I,_Metropolitan_of_Cetinje_01.jpg",
+    "via": "Cetinje",
+    "title": "File:Mausoleum of Danilo I, Metropolitan of Cetinje 01.jpg"
+  },
+  "bay-of-kotor": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/57/Bay_of_kotor_768x576.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Måns Sjödahl",
+    "licence": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bay_of_kotor_768x576.JPG",
+    "via": "Boka Kotorska",
+    "title": "File:Bay of kotor 768x576.JPG"
+  },
+  "sveti-stefan": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Sveti_Stefan%2C_Montenegro%2C_2014-04-18%2C_DD_01.JPG/960px-Sveti_Stefan%2C_Montenegro%2C_2014-04-18%2C_DD_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sveti_Stefan,_Montenegro,_2014-04-18,_DD_01.JPG",
+    "via": "Sveti Stefan",
+    "title": "File:Sveti Stefan, Montenegro, 2014-04-18, DD 01.JPG"
+  },
+  "budva": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Budva%2C_Montenegro%2C_2014-04-18%2C_DD_01.JPG/960px-Budva%2C_Montenegro%2C_2014-04-18%2C_DD_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Budva,_Montenegro,_2014-04-18,_DD_01.JPG",
+    "via": "Budva Montenegro",
+    "title": "File:Budva, Montenegro, 2014-04-18, DD 01.JPG"
+  },
+  "cfu-airport": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Baggage_vehicles_at_Corfu_International_Airport.jpg/960px-Baggage_vehicles_at_Corfu_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Scanned by User:Piotrus",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Baggage_vehicles_at_Corfu_International_Airport.jpg",
+    "via": "Corfu International Airport",
+    "title": "File:Baggage vehicles at Corfu International Airport.jpg"
+  },
+  "corfu-port": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Port_of_Corfu_%2820_July_2010%29.jpg/960px-Port_of_Corfu_%2820_July_2010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Piotrus",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Port_of_Corfu_(20_July_2010).jpg",
+    "via": "Port of Corfu",
+    "title": "File:Port of Corfu (20 July 2010).jpg"
+  },
+  "saranda-port": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Saranda_Albania_2.jpg/960px-Saranda_Albania_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Images by Gina",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saranda_Albania_2.jpg",
+    "via": "Saranda Albania",
+    "title": "File:Saranda Albania 2.jpg"
+  },
+  "tivat-airport": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Tivat_Airport.jpg/960px-Tivat_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Meelosh",
+    "licence": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Tivat_Airport.jpg",
+    "via": "Tivat Airport",
+    "title": "File:Tivat Airport.jpg"
+  },
+  "podgorica-airport": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Aerodrom_Podgorica.jpg/960px-Aerodrom_Podgorica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bjoertvedt",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aerodrom_Podgorica.jpg",
+    "via": "Podgorica Airport",
+    "title": "File:Aerodrom Podgorica.jpg"
+  },
+  "border-qafebote": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Korfu_to_Konispol.jpg/960px-Korfu_to_Konispol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Albinfo",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Korfu_to_Konispol.jpg",
+    "via": "Konispol",
+    "title": "File:Korfu to Konispol.jpg"
+  },
+  "border-sukobin": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/MN%2C_Ulcinj_017.jpg/960px-MN%2C_Ulcinj_017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Matěj Baťha",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MN,_Ulcinj_017.jpg",
+    "via": "Ulcinj",
+    "title": "File:MN, Ulcinj 017.jpg"
+  },
+  "f-rex": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/20240428_Sofrito_Restaurant_Elia_anagoria.jpg/960px-20240428_Sofrito_Restaurant_Elia_anagoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anagoria",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20240428_Sofrito_Restaurant_Elia_anagoria.jpg",
+    "via": "curated",
+    "title": "File:20240428 Sofrito Restaurant Elia anagoria.jpg"
+  },
+  "f-sofrito": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/20240428_Sofrito_Restaurant_Elia_anagoria.jpg/960px-20240428_Sofrito_Restaurant_Elia_anagoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anagoria",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20240428_Sofrito_Restaurant_Elia_anagoria.jpg",
+    "via": "curated",
+    "title": "File:20240428 Sofrito Restaurant Elia anagoria.jpg"
+  },
+  "f-pastitsada": null,
+  "f-kumquat": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Kumquats.jpg/960px-Kumquats.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Nixmisch",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kumquats.jpg",
+    "via": "curated",
+    "title": "File:Kumquats.jpg"
+  },
+  "f-tsipouro": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Tsipouro-cropped.jpg/960px-Tsipouro-cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Phso2",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tsipouro-cropped.jpg",
+    "via": "curated",
+    "title": "File:Tsipouro-cropped.jpg"
+  },
+  "f-limani-saranda": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Saranda_Albania_2.jpg/960px-Saranda_Albania_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Images by Gina",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Saranda_Albania_2.jpg",
+    "via": "curated",
+    "title": "File:Saranda Albania 2.jpg"
+  },
+  "f-byrek": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Byrek_me_spinaq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Marielabullari",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Byrek_me_spinaq.jpg",
+    "via": "curated",
+    "title": "File:Byrek me spinaq.jpg"
+  },
+  "f-tavekosi": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Elbasan_tava.jpg/960px-Elbasan_tava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "E4024",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Elbasan_tava.jpg",
+    "via": "curated",
+    "title": "File:Elbasan tava.jpg"
+  },
+  "f-fergese": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/F%C3%ABrges%C3%AB_dhe_Tav%C3%AB_me_oriz.jpg/960px-F%C3%ABrges%C3%AB_dhe_Tav%C3%AB_me_oriz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Kj1595",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:F%C3%ABrges%C3%AB_dhe_Tav%C3%AB_me_oriz.jpg",
+    "via": "curated",
+    "title": "File:Fërgesë dhe Tavë me oriz.jpg"
+  },
+  "f-gjirokaster-food": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Qifqi_gjirokastrite.jpg/960px-Qifqi_gjirokastrite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MirelaAndoni",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Qifqi_gjirokastrite.jpg",
+    "via": "curated",
+    "title": "File:Qifqi gjirokastrite.jpg"
+  },
+  "f-berat-food": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Tav%C3%AB_kosi.jpg/960px-Tav%C3%AB_kosi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "MirelaAndoni",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tav%C3%AB_kosi.jpg",
+    "via": "curated",
+    "title": "File:Tavë kosi.jpg"
+  },
+  "f-mrizi": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Mrizi_i_Zanave_restaurant.jpg/960px-Mrizi_i_Zanave_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Arianit",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mrizi_i_Zanave_restaurant.jpg",
+    "via": "curated",
+    "title": "File:Mrizi i Zanave restaurant.jpg"
+  },
+  "f-raki": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Rakia%2C_Sofia_%28_1070644%29.jpg/960px-Rakia%2C_Sofia_%28_1070644%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Matti Blume",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rakia,_Sofia_(_1070644).jpg",
+    "via": "curated",
+    "title": "File:Rakia, Sofia ( 1070644).jpg"
+  },
+  "f-konoba-scala": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Crni_Rizoto_-_Pizzeria_Desetka_%2814848569142%29.jpg/960px-Crni_Rizoto_-_Pizzeria_Desetka_%2814848569142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Haydn Blackey from Cardiff, Wales",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crni_Rizoto_-_Pizzeria_Desetka_(14848569142).jpg",
+    "via": "curated",
+    "title": "File:Crni Rizoto - Pizzeria Desetka (14848569142).jpg"
+  },
+  "f-catovica": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Dentex_dentex_grilled.JPG/960px-Dentex_dentex_grilled.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Petar Milošević",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dentex_dentex_grilled.JPG",
+    "via": "curated",
+    "title": "File:Dentex dentex grilled.JPG"
+  },
+  "f-njegusi-prosciutto": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/19/Njegu%C5%A1ki_pr%C5%A1ut.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Klavs",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Njegu%C5%A1ki_pr%C5%A1ut.jpg",
+    "via": "curated",
+    "title": "File:Njeguški pršut.jpg"
+  },
+  "f-black-risotto": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Crni_Rizoto_-_Pizzeria_Desetka_%2814848569142%29.jpg/960px-Crni_Rizoto_-_Pizzeria_Desetka_%2814848569142%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Haydn Blackey from Cardiff, Wales",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crni_Rizoto_-_Pizzeria_Desetka_(14848569142).jpg",
+    "via": "curated",
+    "title": "File:Crni Rizoto - Pizzeria Desetka (14848569142).jpg"
+  },
+  "f-vranac": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Vranac_Crnogoski_%28Plantaze%2C_2011%29.jpg/960px-Vranac_Crnogoski_%28Plantaze%2C_2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wikiarius",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vranac_Crnogoski_(Plantaze,_2011).jpg",
+    "via": "curated",
+    "title": "File:Vranac Crnogoski (Plantaze, 2011).jpg"
+  },
+  "f-kajmak": {
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Kajmak_and_Pr%C5%A1ut_from_Montenegro_01.jpg/960px-Kajmak_and_Pr%C5%A1ut_from_Montenegro_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Milica Buha",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kajmak_and_Pr%C5%A1ut_from_Montenegro_01.jpg",
+    "via": "curated",
+    "title": "File:Kajmak and Pršut from Montenegro 01.jpg"
+  }
+}
