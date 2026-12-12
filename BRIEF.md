@@ -2,7 +2,7 @@
 
 Build a trip-companion web app for a one-week boys trip across **Corfu (Greece) → Albania → Montenegro**, in the **first week of October 2026**.
 
-It is a **clone of the pattern** established by the Valencia app at `../valencia-app` — read that repo (READ-ONLY, do not modify it) and reuse its architecture, component patterns and code style. Then re-theme and re-research for the Balkans.
+It is a **clone of the pattern** established by my earlier Valencia trip app — read that repo (READ-ONLY, do not modify it) and reuse its architecture, component patterns and code style. Then re-theme and re-research for the Balkans.
 
 ## The crew (6)
 
@@ -69,6 +69,6 @@ Minimal waffle. Facts, times, distances, prices in local currency, and links.
 ## Hard constraints
 
 - Work in `../balkans-app` ONLY.
-- `../valencia-app`, `paris-app` and any london app are **READ-ONLY references**. Do not modify, build or deploy them.
+- The earlier trip apps used as references are **READ-ONLY**. Do not modify, build or deploy them.
 - Work autonomously to completion. Don't stop to ask permission for ordinary steps.
 - Report honestly: if a step failed or you skipped something, say so explicitly rather than implying success.
